@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DONI AUTO</title>
+  <script type="module" crossorigin src="./assets/index-DOB2gJjc.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-0tYnkBj-.css">
+</head>
+<body>
+  <header id="home">
+    <h1>DONI AUTO</h1>
+    <nav><a href="#home">Главная</a><a href="#cars">Автомобили</a><a href="#contacts">Контакты</a></nav>
+    <div class="actions" id="guest"><button id="login">Войти</button><button id="register" class="outline">Зарегистрироваться</button></div>
+    <div class="actions" id="account" hidden><button id="profile"></button><button id="logout" class="outline">Выйти</button></div>
+  </header>
+  <section class="hero">
+    <h1>Найди автомобиль своей мечты</h1>
+    <p>Автомобили в Кыргызстане</p>
+    <a class="btn" href="#cars">Смотреть каталог</a>
+  </section>
+  <h2 class="heading" id="cars">Наши автомобили</h2>
+  <div class="filters"><input id="search" placeholder="Поиск автомобиля" aria-label="Поиск автомобиля"><select id="brand" aria-label="Марка"><option value="">Все марки</option></select></div><p id="result"></p>
+  <section class="cars" id="catalog"></section>
+  <footer id="contacts">
+    <h2>DONI AUTO</h2><p>Кыргызстан, Бишкек</p><p><a href="tel:+996706204018">+996 706 204 018</a></p>
+    <div class="actions contact"><a class="btn" href="tel:+996706204018">Позвонить</a><a class="btn whatsapp" href="https://wa.me/996706204018" target="_blank" rel="noopener">WhatsApp</a></div>
+    <p>Учебный проект · 2026</p>
+  <p><a href="./photo-credits.html">Источники фотографий</a></p></footer>
+  <dialog id="auth"><button class="close" type="button" aria-label="Закрыть">×</button><h2 id="authTitle"></h2>
+    <form id="authForm"><label id="nameField">Имя<input id="name" autocomplete="name" maxlength="60"></label><label>Email<input id="email" type="email" required autocomplete="email"></label><label>Пароль<input id="password" type="password" required minlength="6"></label><p class="hint">Учебная форма. Используйте вымышленный пароль.</p><p id="message" role="status"></p><button id="submit" type="submit"></button></form>
+    <button id="switchMode" class="outline"></button>
+  </dialog>
+  <dialog id="details"><button class="close" aria-label="Закрыть">×</button><img id="carImage" alt=""><h2 id="carName"></h2><p id="carDescription"></p><dl id="specs"></dl><a id="source" target="_blank" rel="noopener">Источник характеристик</a><h3 id="carPrice"></h3><a id="askCar" class="btn whatsapp" target="_blank" rel="noopener">Узнать в WhatsApp</a><a class="btn" href="tel:+996706204018">Позвонить</a></dialog>
+  <dialog id="profileDialog"><button class="close" aria-label="Закрыть">×</button><h2>Личный профиль</h2><p id="profileName"></p><p id="profileEmail"></p><p class="hint">Демонстрационный аккаунт</p></dialog>
+</body>
+</html>
