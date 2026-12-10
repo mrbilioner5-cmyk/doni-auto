@@ -1,0 +1,58 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: #111; color: white; font-family: Arial, sans-serif; }
+header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; padding: 24px 7%; background: #181818; }
+header h1, .card h3 { color: orange; }
+nav { display: flex; flex-wrap: wrap; gap: 20px; }
+nav a { color: white; text-decoration: none; }
+nav a:hover { color: orange; }
+.hero { min-height: 430px; background: linear-gradient(#0008,#000b), url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1600') center/cover; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 24px; }
+.hero h1 { font-size: clamp(30px,5vw,52px); }
+.hero p { margin: 20px; }
+.btn, button { background: orange; color: #111; padding: 13px 25px; border: none; border-radius: 6px; text-decoration: none; cursor: pointer; font-weight: bold; }
+.btn:hover, button:hover { background: #ffbf47; }
+.heading { text-align: center; margin: 40px 0 20px; }
+.cars { display: flex; flex-wrap: wrap; justify-content: center; gap: 25px; padding: 20px; }
+.card { background: #222; width: 320px; max-width: 100%; border-radius: 12px; overflow: hidden; padding-bottom: 20px; text-align: center; transition: transform .3s; }
+.card:hover { transform: translateY(-5px); }
+.card img { width: 100%; height: 210px; object-fit: cover; }
+.card h2, .card p, .card h3 { margin: 15px; }
+#result { text-align: center; color: orange; min-height: 24px; padding: 10px; }
+footer { background: #181818; text-align: center; padding: 30px; margin-top: 30px; }
+footer p { margin-top: 10px; color: #aaa; }
+
+.actions { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+[hidden] { display:none !important; }
+.outline { background:transparent; color:orange; border:1px solid orange; }
+.outline:hover { background:#3a2a12; }
+.contact { justify-content:center; margin:20px 0; }
+footer a { color:orange; }
+footer a.btn { color:#111; }
+.whatsapp { background:#25d366; color:#111; }
+.whatsapp:hover { background:#54e58a; }
+dialog { position:fixed; margin:auto; width:min(440px,92vw); max-height:90vh; overflow:auto; background:#222; color:white; border:1px solid #555; border-radius:16px; padding:30px; }
+dialog::backdrop { background:#000b; }
+dialog h2 { color:orange; margin:0 30px 20px 0; }
+dialog p { margin:12px 0; line-height:1.5; }
+.close { position:absolute; right:12px; top:10px; background:transparent; color:white; font-size:24px; padding:4px 12px; }
+.close:hover { background:#444; }
+form { display:grid; gap:14px; }
+label { display:grid; gap:6px; }
+input { width:100%; background:#111; color:white; border:1px solid #666; padding:12px; border-radius:6px; font:inherit; }
+input:focus { outline:2px solid orange; }
+.hint { font-size:13px; color:#bbb; }
+#message { color:#ffb46b; margin:0; }
+#switchMode { margin-top:12px; width:100%; }
+#details img { width:100%; border-radius:8px; margin:20px 0; }
+#details h3 { color:orange; margin:15px 0; }
+#details .btn { display:block; text-align:center; margin-top:10px; }
+
+.filters{display:flex;gap:12px;max-width:900px;margin:20px auto;padding:0 20px}.filters select{background:#222;color:white;border:1px solid #666;border-radius:6px;padding:12px}#details{width:min(620px,94vw)}#specs{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:16px;background:#181818;border-radius:8px}#specs dt{color:#aaa}#specs dd{margin:0}#source{display:block;color:orange;margin-top:12px} .card h2{font-size:22px;min-height:52px} @media(max-width:500px){.filters{flex-direction:column}}
+
+.cars { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr)); max-width:1440px; margin:auto; gap:24px; }
+.card { width:100%; min-width:0; display:flex; flex-direction:column; align-items:center; }
+.card img { display:block; width:100%; height:220px; flex-shrink:0; object-fit:cover; background:#292929; }
+.card h2 { min-height:0; overflow-wrap:anywhere; }
+.card p { flex:1; }
+.card button { margin-top:auto; }
+.filters input { min-width:0; }
